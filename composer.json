@@ -1,0 +1,26 @@
+{
+    "name": "spoova/rebase",
+    "description": "Composer plugin that relocates spoova/mi to the project root when pulled in as a transitive dependency",
+    "type": "composer-plugin",
+    "license": "MIT",
+    "keywords": ["php ", "framework", "Spoova", "composer-plugin"],
+    "authors": [
+        {
+            "name": "Akinola Saheed",
+            "email": "teymss@gmail.com"
+        }
+    ],
+    "require": {
+        "composer-plugin-api": "^2.0",
+        "spoova/mi": "^2.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Spoova\\Rebase\\": "src/"
+        }
+    },
+    "extra": {
+        "class": "Spoova\\Rebase\\Plugin"
+    },
+    "minimum-stability": "dev"
+}
